@@ -1,0 +1,16 @@
+{
+  "name": "macdeer",
+  "owner": {
+    "name": "MacDeer",
+    "url": "https://macdeer.com"
+  },
+  "description": "AI plugins from MacDeer",
+  "plugins": [
+    {
+      "name": "markdown-to-pdf",
+      "source": "./plugins/markdown-to-pdf",
+      "description": "Typeset Markdown into polished PDFs on your own computer, with 97 templates for reports, invoices, contracts, papers and resumes. Needs Node.js 20 or later.",
+      "category": "productivity"
+    }
+  ]
+}

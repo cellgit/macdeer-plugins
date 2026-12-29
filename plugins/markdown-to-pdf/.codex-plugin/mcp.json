@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "markdown-to-pdf": {
+      "command": "node",
+      "args": [
+        "./server/server.mjs"
+      ],
+      "cwd": ".",
+      "tool_timeout_sec": 600,
+      "env_vars": [
+        "HTTPS_PROXY",
+        "https_proxy",
+        "HTTP_PROXY",
+        "http_proxy",
+        "NO_PROXY",
+        "no_proxy"
+      ]
+    }
+  }
+}

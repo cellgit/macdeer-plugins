@@ -1,0 +1,20 @@
+{
+  "name": "macdeer",
+  "interface": {
+    "displayName": "MacDeer"
+  },
+  "plugins": [
+    {
+      "name": "markdown-to-pdf",
+      "source": {
+        "source": "local",
+        "path": "./plugins/markdown-to-pdf"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

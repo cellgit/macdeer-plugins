@@ -1,0 +1,42 @@
+{
+  "name": "markdown-to-pdf",
+  "version": "1.0.0",
+  "description": "Typeset Markdown into polished PDFs on your own computer, with 97 templates for reports, invoices, contracts, papers and resumes. Needs Node.js 20 or later.",
+  "author": {
+    "name": "MacDeer",
+    "url": "https://macdeer.com"
+  },
+  "homepage": "https://pdf.macdeer.com/ai",
+  "keywords": [
+    "markdown",
+    "pdf",
+    "typesetting",
+    "template",
+    "invoice",
+    "resume"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.codex-plugin/mcp.json",
+  "interface": {
+    "displayName": "Markdown to PDF",
+    "shortDescription": "Turn Markdown into polished PDFs",
+    "longDescription": "97 templates for reports, invoices, contracts, papers, resumes, exams, and more. PDFs are made on your computer; documents are not uploaded. Free, no sign-up. Needs Node.js 20 or later.",
+    "developerName": "MacDeer",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://pdf.macdeer.com",
+    "privacyPolicyURL": "https://pdf.macdeer.com/privacy",
+    "termsOfServiceURL": "https://pdf.macdeer.com/terms",
+    "defaultPrompt": [
+      "Turn this Markdown file into a PDF",
+      "Write this week's status report and save it as a PDF",
+      "Make an invoice for this project with the invoice template"
+    ],
+    "brandColor": "#1F1F1F",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}
