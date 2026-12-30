@@ -14,4 +14,5 @@ description: Write a document and typeset it as a finished PDF, or turn an exist
 7. If the PDF already exists, ask the user before setting `overwrite: true`.
 8. When it's done, tell the user where the PDF is and how many pages it has. If you can view PDFs, check the layout yourself first.
 
-The first run downloads the typesetting engine and fonts, which can take a minute. Tell the user beforehand.
+The Document and Minimal templates run on the user's computer. Their first run downloads the typesetting engine and fonts, which can take a minute, so say so beforehand.
+Every other template sends the document and its pictures to our server, which deletes them once the PDF is made. If the user has said the document must not leave their computer, use only those two.

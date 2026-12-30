@@ -1,7 +1,7 @@
 {
   "name": "markdown-to-pdf",
-  "version": "1.0.0",
-  "description": "Typeset Markdown into polished PDFs on your own computer, with 97 templates for reports, invoices, contracts, papers and resumes. Needs Node.js 20 or later.",
+  "version": "2.0.0",
+  "description": "Typeset Markdown into polished PDFs, with 97 templates for reports, invoices, contracts, papers and resumes. Two templates run on your computer; the rest are typeset on a server in the US (or in China if that one is down), then deleted. Needs Node.js 20 or later.",
   "author": {
     "name": "MacDeer",
     "url": "https://macdeer.com"

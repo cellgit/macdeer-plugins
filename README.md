@@ -6,7 +6,7 @@ Plugins for Claude Code, Codex, and Antigravity. Free, no sign-up.
 | --- | --- |
 | `markdown-to-pdf` | Turns Markdown into PDFs, with 97 templates |
 
-`markdown-to-pdf` runs on your own computer and does not upload your documents. It needs Node.js 20 or later. See the [guide](https://pdf.macdeer.com/ai).
+`markdown-to-pdf` is installed on your own computer. The Document and Minimal templates run there; other templates are typeset on our server in the US (or in China if that one is down), then deleted. It needs Node.js 20 or later. See the [guide](https://pdf.macdeer.com/ai).
 
 ## Install
 

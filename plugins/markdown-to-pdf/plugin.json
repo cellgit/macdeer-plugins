@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "markdown-to-pdf",
-  "version": "1.0.0",
-  "description": "Typeset Markdown into polished PDFs on your own computer, with 97 templates for reports, invoices, contracts, papers and resumes. Needs Node.js 20 or later.",
+  "version": "2.0.0",
+  "description": "Typeset Markdown into polished PDFs, with 97 templates for reports, invoices, contracts, papers and resumes. Two templates run on your computer; the rest are typeset on a server in the US (or in China if that one is down), then deleted. Needs Node.js 20 or later.",
   "author": {
     "name": "MacDeer",
     "url": "https://macdeer.com"
@@ -21,7 +21,7 @@
       "interface": {
         "displayName": "Markdown to PDF",
         "shortDescription": "Turn Markdown into polished PDFs",
-        "longDescription": "97 templates for reports, invoices, contracts, papers, resumes, exams, and more. PDFs are made on your computer; documents are not uploaded. Free, no sign-up. Needs Node.js 20 or later.",
+        "longDescription": "97 templates for reports, invoices, contracts, papers, resumes, exams, and more. Document and Minimal run on your computer; other templates are typeset on our server, then deleted. Free, no sign-up. Needs Node.js 20 or later.",
         "developerName": "MacDeer",
         "category": "Productivity",
         "capabilities": [

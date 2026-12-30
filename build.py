@@ -10,13 +10,13 @@ TEAM = {"name": "MacDeer", "url": "https://macdeer.com"}
 
 PLUGINS = [
     {
-        # 在用户电脑上跑，不是网上的服务
-        "name": "markdown-to-pdf", "title": "Markdown to PDF", "site": "https://pdf.macdeer.com",
+        # 在用户电脑上跑，不是网上的服务；会员模板送到排版服务器
+        "name": "markdown-to-pdf", "version": "2.0.0", "title": "Markdown to PDF", "site": "https://pdf.macdeer.com",
         "server": "server/server.mjs", "category": "Productivity", "capabilities": ["Read", "Write"], "color": "#1F1F1F",
         "terms": "/terms", "privacy": "/privacy",
         "short": "Turn Markdown into polished PDFs",
-        "long": "97 templates for reports, invoices, contracts, papers, resumes, exams, and more. PDFs are made on your computer; documents are not uploaded. Free, no sign-up. Needs Node.js 20 or later.",
-        "description": "Typeset Markdown into polished PDFs on your own computer, with 97 templates for reports, invoices, contracts, papers and resumes. Needs Node.js 20 or later.",
+        "long": "97 templates for reports, invoices, contracts, papers, resumes, exams, and more. Document and Minimal run on your computer; other templates are typeset on our server, then deleted. Free, no sign-up. Needs Node.js 20 or later.",
+        "description": "Typeset Markdown into polished PDFs, with 97 templates for reports, invoices, contracts, papers and resumes. Two templates run on your computer; the rest are typeset on a server in the US (or in China if that one is down), then deleted. Needs Node.js 20 or later.",
         "keywords": ["markdown", "pdf", "typesetting", "template", "invoice", "resume"],
         "prompts": ["Turn this Markdown file into a PDF", "Write this week's status report and save it as a PDF", "Make an invoice for this project with the invoice template"],
     },
@@ -34,7 +34,7 @@ for p in PLUGINS:
     # 本机跑的，各家指插件目录的写法不同
     local = lambda root: {"command": "node", "args": ["${" + root + "}/" + server]}
     base = {
-        "name": p["name"], "version": VERSION, "description": p["description"],
+        "name": p["name"], "version": p.get("version", VERSION), "description": p["description"],
         "author": TEAM, "homepage": p["site"] + "/ai", "keywords": p["keywords"],
     }
     # 通用格式（Agent Plugins）：Codex、ChatGPT、Antigravity 读这两个
